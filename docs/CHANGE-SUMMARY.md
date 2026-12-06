@@ -1,3 +1,8 @@
+> **Region-portability revision:** Bootstrap and policy identity regions are now
+> independent customer inputs. UAE North is only the retained default.
+> Read [region selection and existing-state cautions](REGION-SELECTION.md)
+> before the historical instructions below. No automatic migration or live region validation is implied.
+
 # Current publication note
 
 Azure DevOps vWAN NVA-ready: **Customer testing in progress** as of 22 November 2026.

@@ -52,11 +52,11 @@ run "saudi_available_services_profile" {
 
   assert {
     condition = (
-      module.config.outputs.management_group_settings.location == "uaenorth" &&
+      module.config.outputs.management_group_settings.location == var.management_group_settings.location &&
       module.config.outputs.virtual_hubs.primary.location == "saudiarabiaeast" &&
       jsondecode(local.policy_default_values.resource_group_location).value == "saudiarabiaeast"
     )
-    error_message = "Policy-assignment identities must use UAE North while networking and policy-deployed resource groups remain in Saudi Arabia East."
+    error_message = "Policy identities must use the selected management-group location while networking and policy-created resource groups remain Saudi."
   }
 
   assert {
